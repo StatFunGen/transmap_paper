@@ -99,6 +99,7 @@ chapters:
       - file: Supplementary_Figures/Supplementary_Figure_S7/index
         sections:
           - file: Supplementary_Figures/Supplementary_Figure_S7/Figure_S7a
+          - file: Supplementary_Figures/Supplementary_Figure_S7/Figure_S7b
           - file: Supplementary_Figures/Supplementary_Figure_S7/Figure_S7d
           - file: Supplementary_Figures/Supplementary_Figure_S7/Figure_S7e
           - file: Supplementary_Figures/Supplementary_Figure_S7/Figure_S7f
