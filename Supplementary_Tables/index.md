@@ -11,7 +11,7 @@ Supplementary Tables 2 and 5–11 are sheets of [`Supplementary_Tables.xlsx`](Su
 | Supplementary Table 5 | 1,639 human transcription factors | `Supplementary_Tables.xlsx`, sheet `TableS5` |
 | Supplementary Table 6 | Colocalized variants at conserved positions (Zoonomia primate PhastCons > 0.9) with scores | `Supplementary_Tables.xlsx`, sheet `TableS6` |
 | Supplementary Table 7 | 4,023 *cis*–*trans* colocalization events and their initiating–recipient cell-type configurations | `Supplementary_Tables.xlsx`, sheet `TableS7` |
-| Supplementary Table 8 | Reactome pathways (FDR < 5%) for *cis*-excitatory neuron to *trans*-glia (Ast, Mic, Oli, OPC) events | `Supplementary_Tables.xlsx`, sheet `TableS8` |
+| Supplementary Table 8 | 190 Reactome pathways (nominal P < 0.01; 41 at FDR < 5%) for *cis*-excitatory neuron to *trans*-glia (Ast, Mic, Oli, OPC) events | `Supplementary_Tables.xlsx`, sheet `TableS8` |
 | Supplementary Table 9 | SEC61G event: excitatory-neuron *cis*-eQTL colocalized with microglial *trans*-eGene and *trans*-eProgram QTL, with genes in Programs 31 and 100 | `Supplementary_Tables.xlsx`, sheet `TableS9` |
 | Supplementary Table 10 | GDA event: excitatory-neuron *cis*-eQTL colocalized with a 97-gene astrocytic *trans*-eProgram and 9 glycoprotein QTL, with genes in Program 80 | `Supplementary_Tables.xlsx`, sheet `TableS10` |
 | Supplementary Table 11 | 118 colocalization events involving AD GWAS and at least one molecular QTL | `Supplementary_Tables.xlsx`, sheet `TableS11`; [`Supplementary_Table_11_TransMap_AD_colocalization.bed.gz`](Supplementary_Table_11_TransMap_AD_colocalization.bed.gz) |
