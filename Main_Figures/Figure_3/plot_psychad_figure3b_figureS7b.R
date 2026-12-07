@@ -28,7 +28,7 @@ fm_colour <- "#526B7A"
 coloc_colour <- "#C56635"
 
 configs <- list(
-  list(tag = "Figure_3b", input = "data/Figure_3b_eGene_or_eProgram_metrics.tsv",
+  list(tag = "Figure_3b", input = "data/Figure_3b_eGene_or_eProgram_metrics.rds",
        title = "PsychAD trans-eQTL",
        ids = c("FM_gene_program", "Coloc_gene_program"),
        labels = c("Fine-mapped trans-QTL (eGene + eProgram)",
@@ -36,7 +36,7 @@ configs <- list(
        offsets = c(FM_gene_program = 0.13, Coloc_gene_program = -0.13),
        height = 4.0,
        stem = "Figure_3b_PsychAD_eGene_or_eProgram_recall_precision"),
-  list(tag = "Figure_S7b", input = "../../Supplementary_Figures/Supplementary_Figure_S7/data/Figure_S7b_three_modality_metrics.tsv",
+  list(tag = "Figure_S7b", input = "../../Supplementary_Figures/Supplementary_Figure_S7/data/Figure_S7b_three_modality_metrics.rds",
        title = "PsychAD trans-eQTL",
        ids = c("FM_gene_program", "Coloc_gene_program", "Coloc_program"),
        labels = c("Fine-mapped trans-QTL (eGene + eProgram)",
@@ -49,8 +49,7 @@ configs <- list(
 )
 
 read_figure_data <- function(cfg) {
-  d <- read.delim(file.path(here, cfg$input), check.names = FALSE,
-                  stringsAsFactors = FALSE)
+  d <- readRDS(file.path(here, cfg$input))
   stopifnot(
     nrow(d) == 6L * length(cfg$ids),
     setequal(unique(d$source_context), contexts),
